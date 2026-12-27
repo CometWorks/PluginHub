@@ -13,12 +13,12 @@
 - Total and dry mass no longer include other connected ships
 - Blocks, PCU, thrusters and the other counts include the subgrids
 - The tooltip of the two mass rows still shows the mass with all connected ships, without stations
-- The values are refreshed once per second while the terminal is open
+- The values are refreshed once per second while the Info tab is open
 - Client side only, nothing is changed on the blocks or the server</Description>
 
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
   </SourceDirectories>
 
-  <Commit>98c47a2b96651e1d6a8fd4f2ce0020f7c46e115a</Commit>
+  <Commit>e702186c0144d1b15a7041d49a098dbb71f3c4b2</Commit>
 </PluginData>
