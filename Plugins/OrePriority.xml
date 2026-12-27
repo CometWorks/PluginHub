@@ -12,17 +12,19 @@
 
 - Every refinery has its own setting, several selected ones can be changed together
 - Wanted ore is refilled from the conveyor network and moved to the first slot
+- It is also taken out of other refineries of the same ship or station that do not want it themselves
 - The setting is stored in the Custom Data of the refinery
 
 In single player and as host the plugin sorts the ores itself. On other servers it only changes the setting: there a programmable block has to run this script, one per ship or station:
-https://github.com/Mekitoku/OrePriority/blob/main/Script/Script.cs
+https://github.com/Mekitoku/OrePriority/blob/0f0fae76d6918eb8572bcdcbf7da67d3472ab480/Script/Script.cs
 
-Containers with [X] in their name are left out by the plugin and the script.</Description>
+Containers and refineries with [X] in their name are left out by the plugin and the script.</Description>
 
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
     <Directory>Shared</Directory>
   </SourceDirectories>
 
-  <Commit>431359eb476bb2aed4a4c39812dcd179a92dfe08</Commit>
+  <!-- The script link in the description has to point to the same commit -->
+  <Commit>0f0fae76d6918eb8572bcdcbf7da67d3472ab480</Commit>
 </PluginData>
