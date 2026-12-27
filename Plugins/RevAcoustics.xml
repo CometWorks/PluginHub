@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <!-- Set Commit to the exact 40-char SHA when submitting a PluginHub PR -->
   <Id>revale08-svg/RevAcoustics</Id>
   <FriendlyName>Rev Acoustics</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevAcoustics</GroupId>
-  <Commit>4704ca72824b308032874bb5d329422f0a1b3c6a</Commit>
+  <Commit>ebb7ca5095bfdd2f3ba27d90e68084d3a01591e8</Commit>
+  <Commit>TODO</Commit>
   <SourceDirectories>
     <Directory>src</Directory>
   </SourceDirectories>
   <Asset Name="AssetFolder" Path="assets/" />
   <Tooltip>Realistic Sound 2.0 + Tier-1 shooter XAudio2_9 suite: distance air-absorption LPF, tiered outdoor wet tails, canyon FXEcho, directional cones, blast ducking, room reverb, bulkhead muffling, Doppler, speed-of-sound delay, bone-conduction, and CC0 hull stress groaning.</Tooltip>
-  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE - expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
 
-Rev Acoustics â€” Realistic Sound 2.0 client audio engine for Space Engineers 1.
+Rev Acoustics - Realistic Sound 2.0 client audio engine for Space Engineers 1.
 
 Enhances Space Engineers' native XAudio2 audio pipeline with:
 - Dynamic room-volume FXReverb submix (cockpit, corridor, hangar, mega-hangar, cave) and cross-bulkhead biquad muffling
@@ -25,7 +27,7 @@ Local files under &lt;UserDataPath&gt;\RevAcoustics\ (respecting -appdata): RevA
 
 Compatibility note: Choose either Rev Acoustics or Raytraced Audio (Raytraced Audio mutes the native 3D voices that Rev Acoustics processes).
 
-Chat commands: /ra (status), /ra on|off, /ra reload.</Description>
+Chat commands: /ra (help), /ra status (status), /ra on|off.</Description>
   <Runtimes>CLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
 </PluginData>
