@@ -4,7 +4,7 @@
   <FriendlyName>Rev Acoustics</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevAcoustics</GroupId>
-  <Commit>ebb7ca5095bfdd2f3ba27d90e68084d3a01591e8</Commit>
+  <Commit>f37edc7a1caf29a72b5cfb0f181a98927b057ae6</Commit>
   <SourceDirectories>
     <Directory>src</Directory>
   </SourceDirectories>
@@ -26,6 +26,6 @@ Local files under &lt;UserDataPath&gt;\RevAcoustics\ (respecting -appdata): RevA
 Compatibility note: Choose either Rev Acoustics or Raytraced Audio (Raytraced Audio mutes the native 3D voices that Rev Acoustics processes).
 
 Chat commands: /ra (help), /ra status (status), /ra on|off.</Description>
-  <Runtimes>CLR</Runtimes>
+  <Runtimes>CLR;CoreCLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
 </PluginData>
