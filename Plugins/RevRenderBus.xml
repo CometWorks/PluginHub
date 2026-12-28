@@ -4,7 +4,7 @@
   <FriendlyName>Rev RenderBus</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevRenderBus</GroupId>
-  <Commit>20467827cda6fdf9ca43af645bb090004d469577</Commit>
+  <Commit>0ba490310fed4534c282b00505100d93848b883d</Commit>
   <SourceDirectories>
     <Directory>src</Directory>
   </SourceDirectories>
@@ -22,6 +22,6 @@ Local files under &lt;UserDataPath&gt;\RevRenderBus\ (respecting -appdata):
 - Shaders\ (temporary flattened copies of patched game shaders, cleared automatically at startup)
 
 Type /renderbus in chat to inspect active passes, reserved slots, and shared resources.</Description>
-  <Runtimes>CLR</Runtimes>
+  <Runtimes>CLR;CoreCLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
 </PluginData>
