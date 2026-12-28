@@ -9,9 +9,9 @@
     <Directory>src</Directory>
   </SourceDirectories>
   <Tooltip>Shared VRage.Render11 draw-path bus: ordered shader patches, reserved GPU slots, and shared scene/depth copies for multi-plugin DX11 compatibility.</Tooltip>
-  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE â€” expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
+  <Description>[FIRST DRAFT / EARLY PUBLIC RELEASE - expect rough edges, occasional bugs, and breaking changes; back up your saves before testing.]
 
-Rev RenderBus â€” Shared Direct3D 11 renderer bus for Space Engineers 1.
+Rev RenderBus - Shared Direct3D 11 renderer bus for Space Engineers 1.
 
 Provides ordered multi-plugin shader patch composition, reserved GPU texture/cbuffer slot management, shared scene and depth copies, shader safety guards, GPU breadcrumbs, device-lifetime management, and optional upscaler/Anomaly interop.
 
