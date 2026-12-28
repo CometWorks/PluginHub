@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
-  <!-- Set Commit to the exact 40-char SHA when submitting a PluginHub PR -->
   <Id>revale08-svg/RevEngineCore</Id>
   <FriendlyName>Rev EngineCore</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevEngineCore</GroupId>
   <Commit>46eea469063cff0a4fee0d4c886056d24e16958c</Commit>
-  <Commit>TODO</Commit>
   <SourceDirectories>
     <Directory>SharedCore</Directory>
     <Directory>ClientPlugin/src</Directory>
