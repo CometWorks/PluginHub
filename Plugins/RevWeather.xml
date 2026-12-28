@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
-  <!-- Set Commit to the exact 40-char SHA when submitting a PluginHub PR -->
   <Id>revale08-svg/RevWeather</Id>
   <FriendlyName>Rev Weather</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevWeather</GroupId>
   <Commit>48fdc4e5883fb535c4d194a73192e3d5c625c9d1</Commit>
-  <Commit>TODO</Commit>
   <SourceDirectories>
     <Directory>ClientPlugin/src</Directory>
   </SourceDirectories>
