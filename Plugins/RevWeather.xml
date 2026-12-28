@@ -4,7 +4,7 @@
   <FriendlyName>Rev Weather</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevWeather</GroupId>
-  <Commit>48fdc4e5883fb535c4d194a73192e3d5c625c9d1</Commit>
+  <Commit>211c08ab6f1375a89196e590e4e9fa5bd6f7de14</Commit>
   <SourceDirectories>
     <Directory>ClientPlugin/src</Directory>
   </SourceDirectories>
@@ -29,6 +29,6 @@ Features:
 Local files under &lt;UserDataPath&gt;\RevWeather\ (respecting -appdata): RevWeather.cfg, RevWeather.log, ForecastSchedule.xml, Forecasts\, and ShaderCache\.
 
 Chat commands: /rw (status), /rw help.</Description>
-  <Runtimes>CLR</Runtimes>
+  <Runtimes>CLR;CoreCLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
 </PluginData>
