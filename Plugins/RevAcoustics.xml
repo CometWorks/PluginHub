@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
-  <!-- Set Commit to the exact 40-char SHA when submitting a PluginHub PR -->
   <Id>revale08-svg/RevAcoustics</Id>
   <FriendlyName>Rev Acoustics</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevAcoustics</GroupId>
   <Commit>ebb7ca5095bfdd2f3ba27d90e68084d3a01591e8</Commit>
-  <Commit>TODO</Commit>
   <SourceDirectories>
     <Directory>src</Directory>
   </SourceDirectories>
