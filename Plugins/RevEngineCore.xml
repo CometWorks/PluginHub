@@ -4,7 +4,7 @@
   <FriendlyName>Rev EngineCore</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevEngineCore</GroupId>
-  <Commit>46eea469063cff0a4fee0d4c886056d24e16958c</Commit>
+  <Commit>7d8d4542c29d534b37c2e0ce8234a631c5ec4b8e</Commit>
   <SourceDirectories>
     <Directory>SharedCore</Directory>
     <Directory>ClientPlugin/src</Directory>
@@ -25,6 +25,6 @@ Local files under &lt;UserDataPath&gt;\RevEngineCore\ (respecting -appdata):
 - PlanetCache\v1\ (memory-mapped planet cubemap cache, ~130 MB per 2048x2048 planet; automatic LRU eviction capped at 1024 MB / 30 days by default, leftover .tmp.* swept on startup)
 
 Chat diagnostics: /rc voxelram, /rc voxelcompact.</Description>
-  <Runtimes>CLR</Runtimes>
+  <Runtimes>CLR;CoreCLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
 </PluginData>
