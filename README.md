@@ -1,8 +1,8 @@
-# PluginHub
+# Pulsar Hub
  
 A list of plugins that are used by [Pulsar](https://github.com/SpaceGT/Pulsar).
 
-This repo contains plugins for Space Engineers 1, see [this repository](https://github.com/StarCpt/PluginHub-SE2) for the SE2 PluginHub.
+This repo contains plugins for Space Engineers 1, see [this repository](https://github.com/StarCpt/PluginHub-SE2) for the SE2 Pulsar Hub.
 
 ## Developers
 
