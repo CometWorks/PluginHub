@@ -4,7 +4,7 @@
   <FriendlyName>Rev RenderEngine</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevRenderEngine</GroupId>
-  <Commit>914aa9195874416a61bc7017d65e199de86cd36b</Commit>
+  <Commit>364a74a129023432f18e88c61b206b5cb5b5f095</Commit>
   <DependencyIds>
     <Id>revale08-svg/RevRenderBus</Id>
   </DependencyIds>
