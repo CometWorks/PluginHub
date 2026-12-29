@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>B5B5F549-DE5B-4CC7-9CDC-1F89276BDC4D</Id>
+
+    <!-- GitHub repository ID -->
+    <RepoId>OwendB1/CancelLoading</RepoId>
+
+    <!-- The name of your plugin that will appear in the plugin list -->
+    <FriendlyName>Cancel Loading</FriendlyName>
+
+    <!-- The author name that you want to appear in the plugin list -->
+    <Author>OwendB</Author>
+
+    <!-- Optional tooltip for the plugin in the plugin list -->
+    <Tooltip>Cancel loading into a world and return to the main menu.</Tooltip>
+
+    <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
+    <Description>Misclicked a world or server? Hold the cancel key (Escape by default) on the loading screen to abort the load and return to the main menu, instead of waiting for the whole world to load and then quitting.</Description>
+
+    <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+
+    <!-- The current plugin version's commit hash -->
+    <Commit>e026bb974f54b4dcfbf663dfad7c0386413ede24</Commit>
+
+</PluginData>
