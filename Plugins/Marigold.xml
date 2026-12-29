@@ -17,5 +17,5 @@ Use Arrange HUD to move and resize the display and bars. Save a default layout, 
   <Runtimes>CLR;CoreCLR</Runtimes>
   <Platforms>Windows;Proton</Platforms>
   <RepoId>Taeleus/Marigold</RepoId>
-  <Commit>0784fb3042412eb45d4061f26245c45dc1c7025a</Commit>
+  <Commit>49d43be6e7ffde76425099a0323d980212aa6edb</Commit>
 </PluginData>
