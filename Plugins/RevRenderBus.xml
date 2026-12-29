@@ -4,7 +4,7 @@
   <FriendlyName>Rev RenderBus</FriendlyName>
   <Author>Revale</Author>
   <GroupId>RevRenderBus</GroupId>
-  <Commit>0ba490310fed4534c282b00505100d93848b883d</Commit>
+  <Commit>792a6e0fc175dcfdc5c6dbc8e7b508076187c57e</Commit>
   <SourceDirectories>
     <Directory>src</Directory>
   </SourceDirectories>
