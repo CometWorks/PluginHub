@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
-  <!-- Set Commit to the exact 40-char SHA when submitting a PluginHub PR -->
+  <!-- Set Commit to the exact 40-char SHA when submitting a Pulsar Hub PR -->
   <Id>revale08-svg/Tidewright</Id>
   <FriendlyName>Tidewright</FriendlyName>
   <Author>Revale &amp; ToothlessOneX</Author>

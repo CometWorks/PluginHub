@@ -35,7 +35,7 @@
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
 
-    <!-- The commit the PluginHub build compiles. Pinned after the repo is pushed. -->
+    <!-- The commit the Pulsar Hub build compiles. Pinned after the repo is pushed. -->
     <Commit>5c72c1073cc2414f35a41f17714b4c1911de20e6</Commit>
 
 </PluginData>
