@@ -11,6 +11,8 @@
 - Sorts items into the storage blocks you choose.
 - Keeps blocks between a minimum and a maximum of an item: lockers, reactors, generators, turrets, refineries.
 - Keeps grid-wide quotas by queuing the shortfall in assemblers.
+- Keeps ammo stocked per weapon (magazines per weapon), for vanilla and WeaponCore weapons.
+- Unloads your ships when they dock, if you switch it on, with filters for what is unloaded.
 - Fills a crate with the materials to build a list of blocks.
 - Shows status pages on LCD screens.
 
@@ -31,5 +33,5 @@ Report bugs: https://github.com/scotlandsyard/SpaceEngineersPlugins/issues</Desc
     <Directory>Shared/Personality.cs</Directory>
     <Directory>Shared/PluginStorage.cs</Directory>
   </SourceDirectories>
-  <Commit>341d8fad966dea6031317e93ec436c776c200510</Commit>
+  <Commit>2f5f5b840e51bf311feffe02d3300739bc7acbd3</Commit>
 </PluginData>
