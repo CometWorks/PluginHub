@@ -14,7 +14,7 @@
 
     With the Camera Panning mod, controller zoom works, and the mod obeys each camera's "Enable panning" checkbox in the terminal.
 
-    Client side. Hooks Camera LCD and Target View and reads WeaponCore; all optional. Can follow the SDX2 System Map's theme.
+    Client side. Hooks Camera LCD and Target View and reads WeaponCore; all optional. Can follow the 3D Star Map's theme.
 
     Settings: Pulsar's Config button or Ctrl+Alt+O. Bugs: https://github.com/DrummDrumm/ProtogenCameraOverlays/issues
     Discord (help, bugs, requests): https://discord.gg/7385kKGj8T
@@ -23,7 +23,7 @@
     <Directory>ClientPlugin</Directory>
     <Directory>Core</Directory>
   </SourceDirectories>
-  <Commit>3203630f65d773cbe3ff2853d828cb3c3f43ac50</Commit>
+  <Commit>c758dae504297762a7f8c00aa97e1dead4885719</Commit>
   <Runtimes>CLR,CoreCLR</Runtimes>
   <Platforms>Windows,Linux,Proton</Platforms>
 </PluginData>
