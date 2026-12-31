@@ -4,6 +4,6 @@
   <FriendlyName>Classic SDX1 Drive Sounds for SDX2</FriendlyName>
   <Author>Taeleus</Author>
   <Tooltip>Brings back the SDX1 ignition and burn sounds for 16 SDX2 drives.</Tooltip>
-  <Description>Hear the drive sounds from the original Sigma Draconis Expanse (SDX1) on 16 SDX2 drives, from ignition through sustained thrust. Requires a world running SDX2 Core. Only your audio changes. Type /drivevol to check the volume or /drivevol 75 to set it to 75%. Choose 0 to 200 in steps of 5. The default is 100%. Your setting is saved locally. If a drive is already running, you may need to restart it to hear the change.</Description>
+  <Description>Hear the drive sounds from the original Sigma Draconis Expanse (SDX1) on 16 SDX2 drives, from ignition through sustained thrust. Requires a world running SDX2 Core. Each drive keeps its SDX2 sound range, distant sound behavior and base volume. Thrust and fuel use stay the same. Type /drivevol to check the volume or /drivevol 75 to set it to 75%. Choose 0 to 200 in steps of 5. The default is 100%. Your setting is saved locally. If a drive is already running, you may need to restart it to hear the change.</Description>
   <Hidden>false</Hidden>
 </PluginData>
