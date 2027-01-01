@@ -2,7 +2,7 @@
 <PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
   <Id>1e60723a-305f-4ef6-9bbb-4a13f7330f1a</Id>
   <RepoId>Arstraea/Korean-Localization-Plugin</RepoId>
-  <Commit>81d8bab76ae6d1b2d0691ffb297f887b06dd7dc2</Commit>
+  <Commit>125d7c2e986ed645fad6e91e5c71b5f89da46d6e</Commit>
   <FriendlyName>Korean Localization Plugin</FriendlyName>
   <Author>Arstraea</Author>
   <Tooltip>Works with the Workshop localization pack to add Korean language support to the game.</Tooltip>
