@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
 
-    <!-- Stable plugin id. Never change this. PluginHub consumers depend on it. -->
+    <!-- Stable plugin id. Never change this. Pulsar Hub consumers depend on it. -->
     <Id>A9C29274-E447-49EE-881B-C980E6D190FD</Id>
     <RepoId>PhoenixTheSage/Anomaly</RepoId>
     <FriendlyName>Anomaly Shader Framework</FriendlyName>

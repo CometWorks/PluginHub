@@ -8,11 +8,11 @@ on:
   
 jobs:
   xml-check:
-    if: github.repository == 'CometWorks/PluginHub'
+    if: github.repository == 'CometWorks/se1-pulsar-hub'
     runs-on: ubuntu-latest
 
     steps:
-    - name: Checkout Plugin Hub
+    - name: Checkout Pulsar Hub
       uses: actions/checkout@v4
     - uses: actions/setup-python@v4
       with:
