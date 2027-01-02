@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+    <Id>2bddaef1-9cfc-41ae-8d9c-52dc86ac3438</Id>
+    <RepoId>Taeleus/no_mo_motd</RepoId>
+    <FriendlyName>No Mo MOTD</FriendlyName>
+    <Author>Taeleus</Author>
+    <Tooltip>Skip the automatic Message of the Day when joining a server.</Tooltip>
+    <Description>Skip the MOTD popup and automatic link prompts when joining a server. The respawn screen starts with the message collapsed. Select Show MOTD to read it.</Description>
+    <Runtimes>CLR,CoreCLR</Runtimes>
+    <Commit>eeb8bb9bcb74734e0b000448e41d6915431ba75d</Commit>
+</PluginData>
