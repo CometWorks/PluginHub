@@ -8,7 +8,7 @@ on:
   
 jobs:
   xml-check:
-    if: github.repository == 'CometWorks/PluginHub'
+    if: github.repository == 'CometWorks/se1-pulsar-hub'
     runs-on: ubuntu-latest
 
     steps:
